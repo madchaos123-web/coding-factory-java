@@ -1,0 +1,17 @@
+# Compiled files
+*.class
+bin/
+out/
+target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Environment files
+.env
+
+# Operating system
+.DS_Store
+Thumbs.db
