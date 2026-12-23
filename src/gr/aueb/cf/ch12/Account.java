@@ -96,10 +96,13 @@ public class Account {
      * @param amount the amount to withdraw
      * @throws Exception if the amount is negative or exceeds the balance
      */
-    public void withdraw(double amount) throws Exception {
+    public void withdraw(double amount, String taxNumber) throws Exception {
         try {
             if (amount < 0) {
                 throw new Exception("Withdraw amount must be positive");
+            }
+            if (!isTaxNumberValid(taxNumber)) {
+                throw new Exception("Invalid tax number\n");
             }
             if (amount > balance) {
                 throw new Exception("Insufficient funds");
