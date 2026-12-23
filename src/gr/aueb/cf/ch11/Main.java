@@ -1,5 +1,7 @@
 package gr.aueb.cf.ch11;
 
+import gr.aueb.cf.ch11.model.Product;
+
 public class Main {
 
     public static void main(String[] args) {
@@ -10,6 +12,7 @@ public class Main {
         Teacher carol = new Teacher();
         Teacher jack = new Teacher(1, "Jack", "Smith");
 
+        Product product = new Product(1, "Laptop", 999.99);
 
 
 
